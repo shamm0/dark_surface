@@ -1,6 +1,10 @@
 [
     {
-        "merged": "com.example.dark_surface.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.example.dark_surface.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "com.example.dark_surface.app-debug-32:/layout_main_page.xml.flat",
+        "source": "com.example.dark_surface.app-main-34:/layout/main_page.xml"
+    },
+    {
+        "merged": "com.example.dark_surface.app-debug-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.dark_surface.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
     }
 ]

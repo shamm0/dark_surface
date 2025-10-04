@@ -20,8 +20,9 @@
         android:debuggable="true"
         android:extractNativeLibs="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="dark_surface"
-        android:supportsRtl="true" >
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/LauncherTheme" >
         <activity
             android:name="com.example.dark_surface.MainActivity"
             android:exported="true" >

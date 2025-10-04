@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.dark_surface.app-mergeDebugResources-29:/values-h720dp-v13/values-h720dp-v13.xml",
+            "outputFile": "com.example.dark_surface.app-mergeDebugResources-30:/values-h720dp-v13/values-h720dp-v13.xml",
             "map": [
                 {
                     "source": "/home/shk/.gradle/caches/8.10/transforms/94439a39b82899b18205007ad6a0f6e4/transformed/appcompat-1.7.0/res/values-h720dp-v13/values-h720dp-v13.xml",

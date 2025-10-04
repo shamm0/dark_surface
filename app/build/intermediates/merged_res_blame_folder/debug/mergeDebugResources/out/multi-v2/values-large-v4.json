@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.dark_surface.app-mergeDebugResources-29:/values-large-v4/values-large-v4.xml",
+            "outputFile": "com.example.dark_surface.app-mergeDebugResources-30:/values-large-v4/values-large-v4.xml",
             "map": [
                 {
                     "source": "/home/shk/.gradle/caches/8.10/transforms/ef58876c2c0ed687935b6536f1b3fec2/transformed/material-1.12.0/res/values-large-v4/values-large-v4.xml",
